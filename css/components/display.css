@@ -1,0 +1,24 @@
+
+#display {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    width: 100%;
+    height: var(--display-height);
+    padding: 0 15px;
+
+    background-color: var(--color-display-background);
+    color: var(--color-display-text);
+
+    font-family: var(--font-display);
+    font-size: var(--display-text-size);
+    letter-spacing: 3px;
+    text-align: right;
+
+    border: 3px inset var(--color-display-border);
+    border-radius: var(--border-radius);
+
+    text-shadow: var(--glow-display);
+    overflow: hidden;
+}

@@ -1,0 +1,81 @@
+
+.button {
+    width: var(--button-size);
+    height: var(--button-size);
+
+    font-size: var(--button-text-size);
+    font-family: var(--font-button);
+    font-weight: bold;
+
+    color: var(--color-button-text);
+
+    background: linear-gradient(
+        145deg,
+        var(--color-button),
+        #303a32
+    );
+
+    border: 1px solid #59645b;
+    border-bottom: 4px solid #202a22;
+    border-radius: var(--border-radius);
+
+    cursor: pointer;
+    transition: all 0.1s ease;
+}
+
+
+/* Botões de operação */
+
+#btnAddition,
+#btnSubtraction,
+#btnMultiplication,
+#btnDivision,
+#btnEqual {
+    color: var(--color-operator-text);
+
+    background: linear-gradient(
+        145deg,
+        var(--color-operator),
+        #26382b
+    );
+}
+
+
+/* Botão limpar */
+
+#btnClear {
+    color: var(--color-clear-text);
+
+    background: linear-gradient(
+        145deg,
+        var(--color-clear),
+        #382929
+    );
+}
+
+
+/* Hover */
+
+.button:hover {
+    background: linear-gradient(
+        145deg,
+        var(--color-button-hover),
+        #3b493d
+    );
+
+    color: var(--color-display-text);
+}
+
+#btnClear:hover {
+    background: var(--color-clear-hover);
+    color: var(--color-clear-text);
+}
+
+
+/* Active */
+
+.button:active {
+    transform: translateY(3px);
+    border-bottom-width: 1px;
+    background: var(--color-button-active);
+}

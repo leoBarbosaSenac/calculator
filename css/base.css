@@ -1,0 +1,59 @@
+:root {
+    /* Cores */
+    --color-background: #202c24;
+    --color-calculator: #354137;
+    --color-calculator-border: #566257;
+
+    --color-display-background: #17251b;
+    --color-display-text: #8cff9b;
+    --color-display-border: #38483b;
+
+    --color-button: #414b43;
+    --color-button-hover: #526153;
+    --color-button-active: #263329;
+    --color-button-text: #d5e2d7;
+
+    --color-operator: #354b39;
+    --color-operator-text: #8cff9b;
+
+    --color-clear: #523b3b;
+    --color-clear-hover: #684747;
+    --color-clear-text: #ff8585;
+
+    /* Tipografia */
+    --font-primary: Arial, Helvetica, sans-serif;
+    --font-display: 'DSEG7 Classic', monospace;
+    --font-button: monospace;
+
+    /* Dimensões */
+    --button-size: 60px;
+    --display-height: 75px;
+    --button-text-size: 34px;
+    --display-text-size: 42px;
+
+    /* Espaçamentos */
+    --calculator-padding: 25px;
+    --buttons-gap: 5px;
+    --calculator-gap: 8px;
+
+    /* Bordas */
+    --border-radius: 5px;
+    --calculator-radius: 12px;
+
+    /* Efeitos */
+    --shadow-calculator: 0 12px 25px rgba(0, 0, 0, 0.4);
+    --glow-display: 0 0 5px var(--color-display-text);
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-primary);
+    min-height: 100vh;
+    background-color: var(--color-background);
+}
